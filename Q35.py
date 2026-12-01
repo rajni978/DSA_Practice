@@ -10,3 +10,4 @@ while n!=0:
     total+=fact    
     n= n//10
 print(total==org)     
+Q
